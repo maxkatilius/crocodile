@@ -163,8 +163,8 @@ The full definitions are in [`backend/db/schema.sql`](backend/db/schema.sql), an
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/maxkatilius/croc.git
-cd croc
+git clone https://github.com/maxkatilius/crocodile.git
+cd crocodile
 ```
 
 ### 2. Set up the database
