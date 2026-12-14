@@ -6,6 +6,8 @@ A full-stack website for *Crocodile*, an original card game of skill, speed, mem
 
 **Live site:** [crocodile-mk.netlify.app](https://crocodile-mk.netlify.app)
 
+![Crocodile home page](screenshots/home.png)
+
 ---
 
 ## Overview
@@ -17,6 +19,16 @@ Crocodile started as a card game played in hostels across South-East Asia and wa
 - **Shop:** a product catalogue backed by a PostgreSQL database. It supports colour and size variants, a cart that persists between visits, a multi-step checkout and order records.
 
 The project began in 2023 as a static React + TypeScript site. In 2025 I extended it into a full-stack application with an Express REST API, a relational database and a separately deployed frontend and backend.
+
+## Screenshots
+
+**The Croc Shop:** products with colour and size options and image galleries
+
+![The Croc Shop](screenshots/shop.png)
+
+**The Line-Up:** every card in the custom deck, with its value and role
+
+![The Line-Up of crocodile cards](screenshots/lineup.png)
 
 ## Features
 
@@ -84,6 +96,8 @@ crocodile/
 │   │   └── contact.js        # POST contact message
 │   ├── server.js             # Express app, CORS, route mounting
 │   └── package.json
+│
+├── screenshots/              # Images used in this README
 │
 └── frontend/
     ├── public/
