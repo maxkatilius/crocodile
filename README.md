@@ -12,7 +12,7 @@ A full-stack website for *Crocodile*, an original card game of skill, speed, mem
 
 ## Overview
 
-Crocodile started as a card game played in hostels across South-East Asia and was refined over years of play with friends. This project gives the game a home online. It has three parts:
+Crocodile is a custom card game I developed. This project gives the game a home online. It has three parts:
 
 - **Learn the game:** a step-by-step, multi-page "How to Play" guide covering setup, gameplay, calling "Croc", smackdowns, power cards and prohibited moves.
 - **Meet the crocs:** an illustrated line-up of every card in the custom deck, with its value and role.
